@@ -1,6 +1,6 @@
-# 🧬 GlycoESM-2: A Novel Computational Framework of ESM-Based Hybrid Learning for Identification of Glycometabolic Disease-Associated Proteins from Sequence Information
+# 🧬 GlycoLoc-Net: A Novel Computational Framework of ESM-Based Hybrid Learning for Identification of Glycometabolic Disease-Associated Proteins from Sequence Information
 
-**GlycoESM-2** is an advanced computational framework that integrates  **Hybrid Deep Learning**, and **protein language model (PLM) embeddings** to identify and classify glycometabolism-associated proteins from raw sequence data. The framework contextualized embeddings from **ESM-2 (Evolutionary Scale Modeling)** to capture both explicit positional/compositional patterns and deep evolutionary/structural context learned from large-scale protein corpora.
+**GlycoLoc-Net** is an advanced computational framework that integrates  **Hybrid Deep Learning**, and **protein language model (PLM) embeddings** to identify and classify glycometabolism-associated proteins from raw sequence data. The framework contextualized embeddings from **ESM-2 (Evolutionary Scale Modeling)** to capture both explicit positional/compositional patterns and deep evolutionary/structural context learned from large-scale protein corpora.
 
 > 📄 Manuscript: *"GlycoESM-2: A Novel Computational Framework of ESM-Based Hybrid Learning for Identification of Glycometabolic Disease-Associated Proteins from Sequence Information"*
 
