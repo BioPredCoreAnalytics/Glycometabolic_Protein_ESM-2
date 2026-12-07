@@ -10,8 +10,12 @@
 
 | Name | Affiliation |
 |---|---|
-| **Abid Sohail** *(Corresponding Author)* | Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
+| **Dr. Abid Sohail** *(Corresponding Author)* | Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
 | Hamza Shahab Awan | Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
+| Prof.Dr.Mohammed Ali Al-Ghamdi | Department of Computer Science and Artificial Intelligence, College of Computing, Umm Al-Qura University, Makkah, Saudi Arabia |
+| Dr. Muhammad Ihtisham Umar | 3Department of Pharmacy, COMSATS University Islamabad, Lahore Campus,Pakistan|
+| Muhammad Shahid| Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
+
 
 
 📧 Correspondence: `"Dr. Abid Sohail Bhutta" <  abidbhutta@cuilahore.edu.pk  >`
@@ -143,6 +147,7 @@ Curated glycometabolic protein sequences derived from **UniProt/Swiss-Prot** and
 
 For questions, collaboration, or data access requests:
 **Hamza Shahab Awan** — `hamzashahabawan@gmail.com` / `sp24-pcs-006@cuilahore.edu.pk`
+**Abid Sohail** — `abidbhutta@cuilahore.edu.pk` 
 
 ---
 
