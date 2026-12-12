@@ -14,7 +14,7 @@
 | Hamza Shahab Awan | Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
 | Prof.Dr.Mohammed Ali Al-Ghamdi | Department of Computer Science and Artificial Intelligence, College of Computing, Umm Al-Qura University, Makkah, Saudi Arabia |
 | Dr. Muhammad Ihtisham Umar | 3Department of Pharmacy, COMSATS University Islamabad, Lahore Campus,Pakistan|
-| Muhammad Shahid| Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
+| Dr.Muhammad Shahid| Department of Computer Science, COMSATS University Islamabad, Lahore Campus, Pakistan |
 
 
 
